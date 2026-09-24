@@ -1,4 +1,5 @@
 import type { Product } from '../types/product';
+import { getAssetUrl } from '../utils/assetHelper';
 
 export const PRODUCTS: Product[] = [
   {
@@ -15,26 +16,26 @@ export const PRODUCTS: Product[] = [
       'Inside, our proprietary 40mm Beryllium-coated diaphragm delivers sub-bass authority down to 6 Hz with micro-detail transparency that standard dynamic drivers cannot reproduce.',
       'Magnetic lambskin ear cushions contour around the temporomandibular joint, creating a passive acoustic seal capable of attenuating 28dB of ambient environmental noise without active circuitry.'
     ],
-    heroImage: '/images/products/sonara-one-black.png',
+    heroImage: getAssetUrl('images/products/sonara-one-black.png'),
     gallery: [
-      '/images/products/sonara-one-black.png',
-      '/images/products/sonara-craft-detail.jpg',
-      '/images/products/sonara-cushion-detail.jpg',
-      '/images/products/sonara-driver-detail.jpg'
+      getAssetUrl('images/products/sonara-one-black.png'),
+      getAssetUrl('images/products/sonara-craft-detail.jpg'),
+      getAssetUrl('images/products/sonara-cushion-detail.jpg'),
+      getAssetUrl('images/products/sonara-driver-detail.jpg')
     ],
     finishes: [
       {
         id: 'obsidian-black',
         name: 'Obsidian Black',
         colorCode: '#161718',
-        image: '/images/products/sonara-one-black.png',
+        image: getAssetUrl('images/products/sonara-one-black.png'),
         description: 'Deep micro-bead blasted anodized black aluminum with charcoal memory lambskin.'
       },
       {
         id: 'brushed-silver',
         name: 'Brushed Silver',
         colorCode: '#D0D4D8',
-        image: '/images/products/sonara-one-silver.png',
+        image: getAssetUrl('images/products/sonara-one-silver.png'),
         description: 'Hand-finished brushed aluminum with warm chalk grey leather accents.'
       }
     ],
@@ -86,19 +87,19 @@ export const PRODUCTS: Product[] = [
       'The open-aperture geometric lattice provides virtually unhindered rear airflow, banishing back-wave reflections and generating an expansive three-dimensional soundstage with pin-point instrument separation.',
       'A suspended Italian calfskin floating headband decouples mechanical vibration while distributing weight gracefully over prolonged critical listening sessions.'
     ],
-    heroImage: '/images/products/sonara-master-black.jpg',
+    heroImage: getAssetUrl('images/products/sonara-master-black.jpg'),
     gallery: [
-      '/images/products/sonara-master-black.jpg',
-      '/images/products/sonara-driver-detail.jpg',
-      '/images/products/sonara-lifestyle.jpg',
-      '/images/products/sonara-sound-wave.jpg'
+      getAssetUrl('images/products/sonara-master-black.jpg'),
+      getAssetUrl('images/products/sonara-driver-detail.jpg'),
+      getAssetUrl('images/products/sonara-lifestyle.jpg'),
+      getAssetUrl('images/products/sonara-sound-wave.png')
     ],
     finishes: [
       {
         id: 'obsidian-black',
         name: 'Obsidian Black',
         colorCode: '#18191B',
-        image: '/images/products/sonara-master-black.jpg',
+        image: getAssetUrl('images/products/sonara-master-black.jpg'),
         description: 'Matte black anodized chassis with stainless steel laser-etched resonance lattice.'
       }
     ],
@@ -150,19 +151,19 @@ export const PRODUCTS: Product[] = [
       'Equipped with custom high-efficiency 38mm bio-cellulose drivers and low-jitter internal 24-bit DAC processing, AIR provides wireless playback indistinguishable from studio interconnects.',
       'Touch-intuitive rotary volume navigation and 36-hour continuous battery endurance make it the ultimate companion for modern creators on the move.'
     ],
-    heroImage: '/images/products/sonara-air-black.jpg',
+    heroImage: getAssetUrl('images/products/sonara-air-black.jpg'),
     gallery: [
-      '/images/products/sonara-air-black.jpg',
-      '/images/products/sonara-craft-detail.jpg',
-      '/images/products/sonara-cushion-detail.jpg',
-      '/images/products/sonara-sound-wave.jpg'
+      getAssetUrl('images/products/sonara-air-black.jpg'),
+      getAssetUrl('images/products/sonara-craft-detail.jpg'),
+      getAssetUrl('images/products/sonara-cushion-detail.jpg'),
+      getAssetUrl('images/products/sonara-sound-wave.png')
     ],
     finishes: [
       {
         id: 'obsidian-black',
         name: 'Obsidian Black',
         colorCode: '#1A1C1E',
-        image: '/images/products/sonara-air-black.jpg',
+        image: getAssetUrl('images/products/sonara-air-black.jpg'),
         description: 'Satin micro-textured silicone-ceramic coat resistant to finger oils and scratches.'
       }
     ],

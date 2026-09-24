@@ -6,6 +6,7 @@ import { ProductCard } from '../components/common/ProductCard';
 import { AudioExperienceSection } from '../components/common/AudioExperienceSection';
 import { FaqSection } from '../components/common/FaqSection';
 import { PRODUCTS, BRAND_STORY } from '../data/products';
+import { getAssetUrl } from '../utils/assetHelper';
 
 export const HomePage: React.FC = () => {
   return (
@@ -53,7 +54,7 @@ export const HomePage: React.FC = () => {
             <div className="bg-[#101112] border border-[#2E3236] rounded p-6 flex flex-col justify-between group hover:border-[#ADB2B6]/40 transition-colors">
               <div className="aspect-square w-full rounded overflow-hidden mb-6 bg-[#1C1E20]">
                 <img
-                  src="/images/products/sonara-craft-detail.jpg"
+                  src={getAssetUrl('images/products/sonara-craft-detail.jpg')}
                   alt="Precision knurled hardware detail"
                   className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                   loading="lazy"
@@ -77,7 +78,7 @@ export const HomePage: React.FC = () => {
             <div className="bg-[#101112] border border-[#2E3236] rounded p-6 flex flex-col justify-between group hover:border-[#ADB2B6]/40 transition-colors">
               <div className="aspect-square w-full rounded overflow-hidden mb-6 bg-[#1C1E20]">
                 <img
-                  src="/images/products/sonara-driver-detail.jpg"
+                  src={getAssetUrl('images/products/sonara-driver-detail.jpg')}
                   alt="40mm Beryllium transducer driver"
                   className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                   loading="lazy"
@@ -101,7 +102,7 @@ export const HomePage: React.FC = () => {
             <div className="bg-[#101112] border border-[#2E3236] rounded p-6 flex flex-col justify-between group hover:border-[#ADB2B6]/40 transition-colors">
               <div className="aspect-square w-full rounded overflow-hidden mb-6 bg-[#1C1E20]">
                 <img
-                  src="/images/products/sonara-cushion-detail.jpg"
+                  src={getAssetUrl('images/products/sonara-cushion-detail.jpg')}
                   alt="Orthopedic lambskin cushion detail"
                   className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                   loading="lazy"
@@ -208,7 +209,7 @@ export const HomePage: React.FC = () => {
             <div className="lg:col-span-7 grid grid-cols-2 gap-4">
               <div className="aspect-[4/5] rounded overflow-hidden border border-[#2E3236] bg-[#101112]">
                 <img
-                  src="/images/products/sonara-craft-detail.jpg"
+                  src={getAssetUrl('images/products/sonara-craft-detail.jpg')}
                   alt="Aluminum and knurled knob macro"
                   className="w-full h-full object-cover hover:scale-105 transition-transform duration-700"
                   loading="lazy"
@@ -216,7 +217,7 @@ export const HomePage: React.FC = () => {
               </div>
               <div className="aspect-[4/5] rounded overflow-hidden border border-[#2E3236] bg-[#101112] mt-8">
                 <img
-                  src="/images/products/sonara-cushion-detail.jpg"
+                  src={getAssetUrl('images/products/sonara-cushion-detail.jpg')}
                   alt="Lambskin cushion and pivot macro"
                   className="w-full h-full object-cover hover:scale-105 transition-transform duration-700"
                   loading="lazy"

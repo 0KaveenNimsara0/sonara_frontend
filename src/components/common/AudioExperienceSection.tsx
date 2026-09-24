@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import { Play, Pause, Volume2, VolumeX, Info, Radio } from 'lucide-react';
 import { ambientAudio } from '../../utils/audioEngine';
+import { getAssetUrl } from '../../utils/assetHelper';
 
 export const AudioExperienceSection: React.FC = () => {
   const [isPlaying, setIsPlaying] = useState(false);
@@ -41,7 +42,7 @@ export const AudioExperienceSection: React.FC = () => {
       {/* Background Cymatic Waveform visual - balanced right side */}
       <div className="absolute right-0 sm:right-4 md:right-8 lg:right-14 xl:right-20 top-1/2 -translate-y-1/2 w-[380px] h-[380px] md:w-[460px] md:h-[460px] lg:w-[520px] lg:h-[520px] opacity-25 pointer-events-none select-none">
         <img 
-          src="/images/products/sonara-sound-wave.png" 
+          src={getAssetUrl('images/products/sonara-sound-wave.png')} 
           alt="" 
           className="w-full h-full object-contain filter invert drop-shadow-2xl" 
           aria-hidden="true"

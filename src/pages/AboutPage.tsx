@@ -2,6 +2,7 @@ import React from 'react';
 import { Link } from 'react-router-dom';
 import { ArrowRight, Layers, Sliders, ShieldCheck } from 'lucide-react';
 import { BRAND_STORY } from '../data/products';
+import { getAssetUrl } from '../utils/assetHelper';
 
 export const AboutPage: React.FC = () => {
   return (
@@ -26,7 +27,7 @@ export const AboutPage: React.FC = () => {
         {/* Big Editorial Visual Banner */}
         <div className="w-full aspect-[21/9] rounded-xl overflow-hidden border border-[#2E3236] bg-[#1C1E20] mb-20 relative">
           <img
-            src="/images/products/sonara-lifestyle.jpg"
+            src={getAssetUrl('images/products/sonara-lifestyle.jpg')}
             alt="SONARA listening laboratory"
             className="w-full h-full object-cover"
           />
