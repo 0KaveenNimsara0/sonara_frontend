@@ -1,5 +1,5 @@
 import React from 'react';
-import { BrowserRouter, Routes, Route } from 'react-router-dom';
+import { HashRouter, Routes, Route } from 'react-router-dom';
 import { StoreProvider } from './utils/StoreContext';
 import { Navbar } from './components/layout/Navbar';
 import { Footer } from './components/layout/Footer';
@@ -16,7 +16,7 @@ import { NotFoundPage } from './pages/NotFoundPage';
 export const App: React.FC = () => {
   return (
     <StoreProvider>
-      <BrowserRouter>
+      <HashRouter>
         <ScrollToTop />
         <div className="min-h-screen flex flex-col bg-[#101112] text-[#F1F0EA] selection:bg-[#D9F279] selection:text-[#101112]">
           <Navbar />
@@ -35,7 +35,7 @@ export const App: React.FC = () => {
           <Footer />
           <BagDrawer />
         </div>
-      </BrowserRouter>
+      </HashRouter>
     </StoreProvider>
   );
 };
